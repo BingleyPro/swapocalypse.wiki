@@ -1,6 +1,6 @@
 ![wiki_logo](https://github.com/user-attachments/assets/07e3ac62-a0c8-4c30-964c-bdfe4f9c9879)
 
-Welcome to the **Swapocalypse** Wiki! Here, you can find more detailed guides on what different settings do, and other features of the datapack. On this Home page, you will find simple guides for everything (like the README but more content), and for each section there is also another linked page with even more information. If you still don't know something or need help, open a GitHub Discussion.
+Welcome to the **Swapocalypse** Wiki! Here, you can find more detailed guides on what different settings do, and other features of the datapack. On this Home page, you will find simple guides for everything (like the README but more content), and for each section there is generally another linked page with even more information. If you still don't know something or need help, open a GitHub Discussion.
 
 ## Installation
 You can install the datapack through [Modrinth](https://modrinth.com/datapack/swapocalypse) (recommended) or through [GitHub Releases](https://github.com/BingleyPro/swapocalypse/releases).
