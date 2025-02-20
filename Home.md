@@ -1,6 +1,6 @@
 ![wiki_logo](https://github.com/user-attachments/assets/07e3ac62-a0c8-4c30-964c-bdfe4f9c9879)
 
-Welcome to the **Swapocalypse** Wiki! Here, you can find more detailed guides on what different settings do, and other features of the datapack. On this Home page, you will find simple guides for everything (like the README but more content), and for each section there is generally another linked page with even more information. If you still don't know something or need help, open a GitHub Discussion.
+Welcome to the **Swapocalypse** Wiki! Here, you can find more detailed guides on what different settings do, and other features of the datapack. On this Home page, you will find simple guides for everything (like the README but more content), but there is more content hyperlinked or available from the sidebar. If you still don't know something or need help, open a GitHub Discussion.
 
 ## Installation
 You can install the datapack through [Modrinth](https://modrinth.com/datapack/swapocalypse) (recommended) or through [GitHub Releases](https://github.com/BingleyPro/swapocalypse/releases).
@@ -42,7 +42,8 @@ To set players as spectators, or remove them from being spectators, just run `/t
 Once all settings are configured, click [Start Game] at the top to begin!
 
 ## Playing the Game
+All players (excluding spectators) will be randomly teleported within the worldborder. The distance between each player, and the distance between the worldborder edge and players will be automatically calculated based on the player count and worldborder size.
 
-## Install
+At each swap time, each player will be swapped with a different random player using the [Fisher-Yates](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) shuffle.
 
-You can download the latest version of **Swapocalypse** through [Modrinth](https://modrinth.com/project/swapocalypse).
+When there is one player left, the game will end and they will be awarded with the win.
