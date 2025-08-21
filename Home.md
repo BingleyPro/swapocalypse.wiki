@@ -12,7 +12,7 @@ When you download the .zip file, unzip the contents as a folder into the `saves/
 Once in-game, just run `/reload` to see the title and [New Game] button popup.
 
 ## ⚙️ Settings
-By default, the [New Game] will be greyed out to all users. Whoever is an operator of the world can run `/tag [player_name] add op`, which will allow that player to change any settings and start the game. The reason this system exists is so any one/a few players can change the settings at a time, since this datapack supports unlimited players. Players that do not have the `op` tag will still be able to see what settings are set to.
+By default, the [New Game] will be greyed out to all users. Whoever is an operator of the world can run `/tag [player_name] add op`, which will allow that player to change any settings and start the game. The reason this system exists is so only one or a few players can change the settings at a time, since this datapack supports unlimited players. Players that do not have the `op` tag will still be able to see what settings are set to.
 
 The settings the datapack currently supports are below. Note that under the `Recommended` may not be super recommended, but are made as a guideline to keep settings being set to the extreme without realising.
 
